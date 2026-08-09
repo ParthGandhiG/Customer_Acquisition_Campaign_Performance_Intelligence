@@ -1,0 +1,9 @@
+campaign_id,campaign_name,channel,objective,monthly_budget
+CAM001,Brand Search,Paid Search,Acquisition,85000
+CAM002,NonBrand Search,Paid Search,Acquisition,110000
+CAM003,Meta Prospecting,Paid Social,Acquisition,125000
+CAM004,Meta Retargeting,Paid Social,Conversion,70000
+CAM005,TikTok Prospecting,Paid Social,Acquisition,65000
+CAM006,Display Prospecting,Display,Acquisition,90000
+CAM007,Affiliate Partners,Affiliate,Acquisition,50000
+CAM008,Lifecycle Email,Email,Retention,35000
